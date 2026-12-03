@@ -4,9 +4,15 @@
 
 **Backend Developer · PHP / Laravel**
 
-I build backend features for web applications: APIs, database-backed workflows, background jobs, and third-party integrations. PHP and Laravel are my core stack. I also build projects with Python and Django.
+I build backend features for web applications: APIs, database-backed workflows, background jobs, and third-party integrations. PHP and Laravel are my core stack. I also build web applications and APIs with Python, Django, and FastAPI, and work with Vue.js on the frontend.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/oleh-i-0a98b8178)
+
+## Commercial experience
+
+### [Oladoctor](https://oladoctor.com/en)
+
+As the primary backend developer, I designed and built the Laravel backend from scratch and took it through launch. Oladoctor connects patients across Europe with independent doctors for online consultations. I built appointment scheduling and real-time patient–doctor chat, integrated Stripe payments, and connected the platform to electronic prescription providers.
 
 ## Selected projects
 
